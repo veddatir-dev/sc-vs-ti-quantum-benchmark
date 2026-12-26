@@ -1,0 +1,10 @@
+qiskit>=1.2.0
+qiskit-aer>=0.15.0
+qiskit-ibm-runtime>=0.29.0
+qiskit-ionq>=0.5.0
+numpy>=1.26.0
+scipy>=1.13.0
+pandas>=2.2.0
+matplotlib>=3.9.0
+jupyter>=1.1.0
+python-dotenv>=1.0.1
