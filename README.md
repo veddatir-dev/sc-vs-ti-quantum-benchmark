@@ -47,7 +47,3 @@ Run the notebooks sequentially to reproduce the full benchmark pipeline:
 1. `01_aer_scaling.ipynb`: Establishes noiseless baselines and qubit-scaling behavior using `qiskit-aer`.
 2. `02_ibm_fez_ionq_sim.ipynb`: Compares superconducting hardware (`ibm_fez`) against trapped-ion simulation models.
 3. `03_real_qpu_comparison.ipynb`: Evaluates end-to-end execution fidelity, circuit depth overhead, and two-qubit gate counts across real QPUs.
-
-## Security Note
-
-No API keys or client secrets are stored in this repository. All notebooks read credentials dynamically from environment variables or interactive masked prompts (`getpass`).
